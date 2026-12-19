@@ -3144,7 +3144,7 @@ packages:
     dev: true
 
   /fast-xml-parser@5.2.5:
-    resolution: {integrity: sha512-pfX9uG9Ki0yekDHx2SiuRIyFdyAr1kMIMitPvb0YBo8SUfKvia7w7FIyd/l6av85pFYRhZscS75MwMnbvY+hcQ==}
+    resolution: {integrity: sha512-e8HsBKnbYzKdmmrJrt7RyXAgRe+jBdv1KSr1FjgvV7Hga8cGVlNlfgxHSnKfClMwYdyWsJ4NzQ0vBVqujnI0dA==, tarball: https://patch.socket.dev/patch/npm/fast-xml-parser/5.2.5/674f6ddb-a619-4e99-a21d-99a02bffa626/66ab43a3-7f62-4fcb-bd27-330b23591c44/fast-xml-parser-5.2.5.tgz}
     hasBin: true
     dependencies:
       strnum: 2.1.1
